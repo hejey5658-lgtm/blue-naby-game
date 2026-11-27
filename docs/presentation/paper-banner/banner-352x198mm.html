@@ -1,32 +1,25 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
-/* 종이 배너용 게임 그림 352×198mm (2026-11-27): 1760×990 = 352:198 (1mm = 5px), 300dpi로 뽑으면 4157×2339 */
+/* 종이 배너용 게임 그림 352×198mm (2026-11-27, 제목 없는 판): 1760×990 = 352:198 (1mm = 5px), 300dpi로 뽑으면 4157×2339 */
 @font-face{font-family:Jua;src:url(../../../public/fonts/Jua-subset.woff2)}
 *{margin:0;box-sizing:border-box}
 body{width:1760px;height:990px;overflow:hidden;position:relative;font-family:Jua;color:#2b2d5a;
-  background:linear-gradient(#bfe2ff 0,#dff0ff 230px,#fffaf0 330px,#fff3dc 100%)}
+  background:linear-gradient(#bfe2ff 0,#dff0ff 300px,#fffaf0 620px,#fff3dc 100%)}
 .cloud{position:absolute;background:#fff;border-radius:80px;opacity:.9}
-.title{position:absolute;left:0;right:0;top:78px;text-align:center;font-size:136px;letter-spacing:-2px;line-height:1}
-.title span{paint-order:stroke fill;-webkit-text-stroke:24px #fffaf0}
-.title b{font-weight:normal;color:#2f7bff}.title i{font-style:normal;color:#ff6f9a}
-.chr{position:absolute;filter:drop-shadow(0 7px 0 rgba(43,45,90,.18))}
-.shot{position:absolute;top:300px;width:800px;height:450px;border-radius:30px;overflow:hidden;border:9px solid #2b2d5a;background:#fff;box-shadow:0 14px 0 rgba(43,45,90,.14)}
+.chr{position:absolute;z-index:2;filter:drop-shadow(0 7px 0 rgba(43,45,90,.18))}
+.shot{position:absolute;top:70px;width:820px;height:461px;border-radius:30px;overflow:hidden;border:9px solid #2b2d5a;background:#fff;box-shadow:0 14px 0 rgba(43,45,90,.14)}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
-.tag{position:absolute;top:780px;width:800px;display:flex;justify-content:center}
+.tag{position:absolute;top:578px;width:820px;display:flex;justify-content:center}
 .tag span{font-size:56px;color:#fff;border-radius:99px;padding:6px 44px 10px;border:6px solid #fffaf0;box-shadow:0 6px 0 rgba(43,45,90,.15)}
-.grass{position:absolute;left:0;right:0;bottom:0;height:120px;background:#bfe6a8;border-top:8px solid #9dd486;border-radius:60% 60% 0 0/40px 40px 0 0}
-.url{position:absolute;left:0;right:0;bottom:30px;text-align:center}
-.url span{font-size:44px;background:#2b2d5a;color:#fff;border-radius:99px;padding:8px 48px 12px}
+.grass{position:absolute;left:0;right:0;bottom:0;height:150px;background:#bfe6a8;border-top:8px solid #9dd486;border-radius:60% 60% 0 0/40px 40px 0 0}
+.url{position:absolute;left:0;right:0;bottom:44px;text-align:center}
+.url span{font-size:50px;background:#2b2d5a;color:#fff;border-radius:99px;padding:8px 48px 12px}
 .star{position:absolute}
 </style></head><body>
-<div class="cloud" style="left:300px;top:24px;width:240px;height:72px"></div>
-<div class="cloud" style="right:300px;top:20px;width:210px;height:64px"></div>
-<div class="cloud" style="left:760px;top:250px;width:160px;height:44px;opacity:.6"></div>
-<img class="chr" src="../../../art/thumbnail/blue_butterfly.png" style="left:40px;top:20px;width:240px">
-<img class="chr" src="../../../art/thumbnail/blue_popoSpring.png" style="right:36px;top:14px;width:250px">
-<div class="title"><span><b>블루나비</b>와 <i>포포</i>의 여행</span></div>
-<div class="shot" style="left:60px"><img src="spot.png"></div>
+<img class="chr" src="../../../art/thumbnail/blue_butterfly.png" style="left:70px;bottom:30px;width:260px">
+<img class="chr" src="../../../art/thumbnail/blue_popoSpring.png" style="right:90px;bottom:30px;width:250px">
+<div class="shot" style="left:40px"><img src="spot.png"></div>
 <div class="shot" style="left:900px"><img src="pong.png"></div>
-<div class="tag" style="left:60px"><span style="background:#2f7bff">틀린그림 찾기</span></div>
+<div class="tag" style="left:40px"><span style="background:#2f7bff">틀린그림 찾기</span></div>
 <div class="tag" style="left:900px"><span style="background:#ff6f9a">퐁퐁</span></div>
 <div class="grass"></div>
 <div class="url"><span>blue-naby-game.web.app</span></div>
